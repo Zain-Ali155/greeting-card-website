@@ -1,0 +1,106 @@
+
+* 
+{
+  margin: 0%;
+  padding: 0%;
+
+}
+body{
+  background-color: rgb(236, 236, 236);
+}
+/* 1header */
+.bg-red{
+  background-color: #af181e;
+}
+.header2{
+  background-color: rgba(175,24,30,255);
+}
+i:hover{
+    
+  color: #1e80f0;
+}
+a{
+  text-decoration: none;
+}
+/* shoppingicon */
+  .special{
+    font-size: 25px;
+  }
+  .specialh{
+    font-size: 28px;
+  }
+  
+
+.social-icons{
+ font-size: 1.2rem;
+}
+.icons {
+  font-size: 25pt;
+  text-decoration: none;
+  
+}
+/* 2ndhead */
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #000000;
+}
+
+.navbar-nav .nav-link:hover::before {
+  width: 100%;
+}
+.contect
+{
+  
+  padding-bottom: 50px;
+}
+.xyz{
+  padding-top: 100px;
+  padding-left: 100px;
+}
+#inputname
+{
+  border: solid black 2px;
+}
+#inputemail
+{
+  border: solid black 2px;
+}
+#inputAddress
+{
+  border: solid black 2px;
+}
+#exampleFormControlTextarea1
+{
+  border: solid black 2px;
+}
+
+  
+  @media only screen and (max-width: 600px) {
+    .input-group {
+      display: none;
+    }
+    .contect
+    {
+      padding: 0%;
+    }
+    .xyz{
+   display: none;
+    }
+  }

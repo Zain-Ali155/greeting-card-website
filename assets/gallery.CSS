@@ -1,0 +1,114 @@
+
+* 
+{
+  margin: 0%;
+  padding: 0%;
+
+}
+body{
+  background-color: rgb(236, 236, 236);
+}
+/* 1header */
+.bg-red{
+  background-color: #af181e;
+}
+.header2{
+  background-color: rgba(175,24,30,255);
+}
+i:hover{
+    
+  color: #1e80f0;
+}
+a{
+  text-decoration: none;
+}
+/* shoppingicon */
+  .special{
+    font-size: 25px;
+  }
+  .specialh{
+    font-size: 28px;
+  }
+  
+
+.social-icons{
+ font-size: 1.2rem;
+}
+.icons {
+  font-size: 25pt;
+  text-decoration: none;
+  
+}
+/* 2ndhead */
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #000;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link::before {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #000000;
+}
+
+.navbar-nav .nav-link:hover::before {
+  width: 100%;
+}
+ /* gellary */
+ img{ max-width:100%;}
+
+ .gallery_box li{
+    width:33.333333%;
+    max-width: 100% ; 
+    display:inline-block; 
+    float: left; 
+    text-align: center;
+    overflow: hidden;  
+     position: relative;
+     border-top: #fff solid 2px;
+     background-color: black;
+   }
+ .gallery_box{ padding:0;
+   display: flow-root;
+ height: 130vh;
+ }
+ 
+ .gallery_box li:hover img {
+     -moz-transform: scale(1.1);
+     -webkit-transform: scale(1.1);
+     -ms-transform: scale(1.1);
+     -o-transform: scale(1.1);
+     transform: scale(1.1);
+ }
+ .gallery_box li img{-webkit-transition: transform 0.5s ease;
+     -o-transition: transform 0.5s ease;
+     transition: transform 0.5s ease;}
+ .gallery_box li:nth-child(even) {
+     height: 400px;
+ }
+ .gallery_box li:nth-child(odd) {
+     height: 500px; 
+ }
+ .gallery_box li:nth-child(odd) .box_data{ background:rgba(0,0,0,0.17) }
+ .gallery_box li:nth-child(even) .box_data{ background:rgba(0, 0, 0, 0.27) }
+ .gallery_box .box_data{ position:absolute; top: 0; left: 0; right:0; bottom:0;;}
+ .gallery_box .box_data span{ position:absolute; top: 50%; transform: translateY(-50%); left:0 ; right:0; font-size:24px;}
+ .gallery_box li:hover .box_data{ background:rgba(255,0,39,0.55)}
+
+  
+  @media only screen and (max-width: 600px) {
+    .input-group {
+      display: none;
+    }
+  }
